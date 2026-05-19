@@ -6,13 +6,13 @@ All Wheel of Heaven sites are hosted on Cloudflare Pages for edge deployment and
 
 | Site | Project Name | Custom Domain | Build Command |
 |------|--------------|---------------|---------------|
-| www | wheelofheaven | www.wheelofheaven.io | See below |
-| api | api-wheelofheaven | api.wheelofheaven.io | See below |
-| assets | assets-wheelofheaven | assets.wheelofheaven.io | N/A (static) |
+| www | wheelofheaven | www.wheelofheaven.world | See below |
+| api | api-wheelofheaven | api.wheelofheaven.world | See below |
+| assets | assets-wheelofheaven | assets.wheelofheaven.world | N/A (static) |
 
 ## Build Configuration
 
-### www.wheelofheaven.io
+### www.wheelofheaven.world
 
 Since Cloudflare doesn't have Zola pre-installed, we download it at build time:
 
@@ -26,7 +26,7 @@ curl -sL https://github.com/getzola/zola/releases/download/v0.22.0/zola-v0.22.0-
 **Environment variables:**
 - None required (Zola reads config.toml)
 
-### api.wheelofheaven.io
+### api.wheelofheaven.world
 
 **Build command:**
 ```bash
@@ -35,7 +35,7 @@ curl -sL https://github.com/getzola/zola/releases/download/v0.22.0/zola-v0.22.0-
 
 **Build output directory:** `public`
 
-### assets.wheelofheaven.io
+### assets.wheelofheaven.world
 
 **Build command:** None (static files only)
 
@@ -71,7 +71,7 @@ For private repos, use deploy keys or HTTPS with token.
 
 ### DNS Configuration
 
-For apex domain (`wheelofheaven.io`):
+For apex domain (`wheelofheaven.world`):
 ```
 Type: CNAME
 Name: @
@@ -79,7 +79,7 @@ Target: wheelofheaven.pages.dev
 Proxied: Yes
 ```
 
-For subdomain (`www.wheelofheaven.io`):
+For subdomain (`www.wheelofheaven.world`):
 ```
 Type: CNAME
 Name: www

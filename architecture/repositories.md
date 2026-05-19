@@ -4,7 +4,7 @@ Complete inventory of Wheel of Heaven repositories.
 
 ## Core Repositories
 
-### www.wheelofheaven.io
+### www.wheelofheaven.io (deployed at www.wheelofheaven.world)
 Main public-facing knowledge base.
 
 ```
@@ -25,9 +25,9 @@ www.wheelofheaven.io/
         └── deploy.yml       # Cloudflare Pages deploy
 ```
 
-**Stats:** 1,251 pages, 86 sections, 9 languages
+**Languages:** 10 (en, de, fr, es, ru, ja, zh, zh-Hant, ko, he — Hebrew renders RTL)
 
-### api.wheelofheaven.io
+### api.wheelofheaven.io (deployed at api.wheelofheaven.world)
 JSON API for programmatic access.
 
 ```
@@ -56,9 +56,9 @@ api.wheelofheaven.io/
 ```
 
 **Endpoints:**
-- `/v1/wiki/` - Wiki entries (101)
-- `/v1/timeline/` - Timeline ages (14)
-- `/v1/traditions/` - Religious traditions (4)
+- `/v1/wiki/` - Wiki entries
+- `/v1/timeline/` - Precessional ages
+- `/v1/traditions/` - Religious traditions
 - `/v1/search/` - Full search index
 
 ### bifrost
@@ -98,11 +98,12 @@ Markdown content shared via submodules.
 
 ```
 data-content/
-├── wiki/                    # 102 encyclopedia entries
-├── timeline/                # 15 age pages
-├── resources/               # 68 resource entries
-├── essentials/              # 7 quick guides
-├── explainers/              # 2 in-depth articles
+├── wiki/                    # Encyclopedia entries
+├── timeline/                # Precessional age pages
+├── library/                 # Sacred and primary texts
+├── articles/                # Long-form essays (idea-driven, evergreen)
+├── news/                    # Newsroom dispatches (event-driven, decays)
+├── sources/                 # Bibliography section index
 ├── de/                      # German translations
 ├── es/                      # Spanish translations
 ├── fr/                      # French translations
@@ -111,6 +112,7 @@ data-content/
 ├── ru/                      # Russian translations
 ├── zh/                      # Simplified Chinese
 ├── zh-Hant/                 # Traditional Chinese
+├── he/                      # Hebrew (RTL)
 ├── i18n/
 │   └── glossary.json        # Term translations
 ├── scripts/
@@ -120,8 +122,6 @@ data-content/
     └── workflows/
         └── validate.yml     # CI validation
 ```
-
-**Stats:** 1,330 markdown files, ~83% translated (6 languages)
 
 ### data-library
 Book data in structured JSON format.
@@ -139,51 +139,64 @@ data-library/
 **Format:** Split chapters with paragraph-level refs (TBWTT-1:5)
 
 ### data-images
-Image processing pipeline.
+Image processing pipeline (responsive AVIF/WebP/JPEG, OG cards across 10 languages).
 
 ```
 data-images/
-├── sources/                 # Original images
-├── raw/                     # Unprocessed uploads
-├── processed/               # Optimized output
-├── scripts/
-│   ├── process_images.py    # AVIF/WebP conversion
-│   └── deploy_to_cdn.py     # CDN upload
-└── manifest.yaml            # Processing config
+├── raw/                     # Original images
+├── processed/               # Optimized output (per-format trees)
+├── og/                      # Open Graph image renderer (Playwright + Jinja)
+│   ├── scripts/
+│   ├── templates/           # Per-section .html.j2 + _base.css
+│   └── manifest.yaml
+└── scripts/                 # Process + sync to assets repo
 ```
+
+### data-cinematics
+Video asset pipeline. Converts source loops to optimized WebM (AV1) for web delivery.
+
+### data-sources (private)
+Original PDF/EPUB source material used by the ingest pipeline to produce
+structured book JSON for data-library.
+
+### data-bibliography (legacy)
+Original bibliography record repository. Seeded `data/sources.json` on first
+build of the new JSON-driven `/sources/` pipeline; no longer a submodule of
+the site. Kept in the org as a historical record.
+
+### assets.wheelofheaven.io
+Cloudflare-served static asset repository (images, OG cards, brand assets).
+Populated by the sync scripts in `data-images/` and `data-cinematics/`.
 
 ## Support Repositories
-
-### .claude
-AI assistant context and documentation.
-
-```
-.claude/
-├── README.md
-├── architecture/            # System docs
-├── plans/                   # Implementation plans
-├── todos/                   # Task tracking
-└── roadmap/                 # Q1 2026 roadmap
-```
 
 ### docs
 This documentation repository.
 
-### utilities
-One-off maintenance scripts.
+### .claude
+AI assistant context, plans, and roadmaps.
 
-```
-utilities/
-├── bulk_add_menu_identifiers.py
-├── frontmatter_description_translator.py
-├── frontmatter_title_replacer.py
-├── wiki_article_translator.py
-├── seo-audit/
-└── sitemap-tools/
-```
+### utilities
+One-off maintenance scripts (frontmatter munging, SEO audit, sitemap tools).
 
 ### reference
 Private visual reference collection (art inspiration).
+
+### epub.wheelofheaven
+EPUB build harness for the Wheel of Heaven timeline — twelve precessional
+ages plus prologue/epilogue, generated from the same Markdown that powers
+the timeline section on the site.
+
+### ingest
+PDF → structured JSON ingestion pipeline. Feeds data-library from
+data-sources.
+
+### raw-media
+Raw video loops and intermediate files. Source tree for data-cinematics.
+
+### genesis
+Standalone planet-builder game prototype (not part of the knowledge-base
+site).
 
 ## Repository URLs
 
@@ -191,9 +204,20 @@ Private visual reference collection (art inspiration).
 |------|-----|
 | www | github.com/wheelofheaven/www.wheelofheaven.io |
 | api | github.com/wheelofheaven/api.wheelofheaven.io |
+| assets | github.com/wheelofheaven/assets.wheelofheaven.io |
 | bifrost | github.com/wheelofheaven/bifrost |
 | data-content | github.com/wheelofheaven/data-content |
 | data-library | github.com/wheelofheaven/data-library |
 | data-images | github.com/wheelofheaven/data-images |
+| data-cinematics | github.com/wheelofheaven/data-cinematics |
+| data-sources | github.com/wheelofheaven/data-sources (private) |
+| data-bibliography | github.com/wheelofheaven/data-bibliography (legacy) |
 | docs | github.com/wheelofheaven/docs |
 | .claude | github.com/wheelofheaven/.claude |
+| .github | github.com/wheelofheaven/.github (org profile + issue templates) |
+| utilities | github.com/wheelofheaven/utilities |
+| reference | github.com/wheelofheaven/reference (private) |
+| epub.wheelofheaven | github.com/wheelofheaven/epub.wheelofheaven |
+| ingest | github.com/wheelofheaven/ingest |
+| raw-media | github.com/wheelofheaven/raw-media |
+| genesis | github.com/wheelofheaven/genesis |

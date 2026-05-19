@@ -15,9 +15,9 @@ Technical documentation for the Wheel of Heaven knowledge base ecosystem.
 
 | Site | URL | Purpose |
 |------|-----|---------|
-| www | [wheelofheaven.io](https://www.wheelofheaven.io) | Main knowledge base |
-| api | [api.wheelofheaven.io](https://api.wheelofheaven.io) | JSON API |
-| assets | [assets.wheelofheaven.io](https://assets.wheelofheaven.io) | CDN for images |
+| www | [wheelofheaven.world](https://www.wheelofheaven.world) | Main knowledge base |
+| api | [api.wheelofheaven.world](https://api.wheelofheaven.world) | JSON API |
+| assets | [assets.wheelofheaven.world](https://assets.wheelofheaven.world) | CDN for images |
 
 ## Repository Map
 
@@ -39,7 +39,7 @@ wheelofheaven/
 - **Hosting:** Cloudflare Pages
 - **CDN:** Cloudflare (assets subdomain)
 - **Task Runner:** [mise](https://mise.jdx.dev/)
-- **Languages:** 9 (en, de, es, fr, ja, ko, ru, zh, zh-Hant)
+- **Languages:** 10 (en, de, es, fr, ja, ko, ru, zh, zh-Hant, he)
 
 ## Documentation Structure
 

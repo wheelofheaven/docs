@@ -38,9 +38,9 @@ The Wheel of Heaven ecosystem uses a modular architecture with Git submodules to
 │  │  │                 │ │                 │ │                 │         │    │
 │  │  │ • templates/    │ │ • wiki/         │ │ • catalog.json  │         │    │
 │  │  │ • sass/         │ │ • timeline/     │ │ • books/        │         │    │
-│  │  │ • static/js/    │ │ • resources/    │ │   └── chapters/ │         │    │
-│  │  │ • shortcodes/   │ │ • essentials/   │ │                 │         │    │
-│  │  │                 │ │ • explainers/   │ │                 │         │    │
+│  │  │ • static/js/    │ │ • articles/     │ │   └── chapters/ │         │    │
+│  │  │ • shortcodes/   │ │ • news/         │ │                 │         │    │
+│  │  │                 │ │ • library/      │ │                 │         │    │
 │  │  │                 │ │ • i18n/         │ │                 │         │    │
 │  │  └─────────────────┘ └─────────────────┘ └─────────────────┘         │    │
 │  └──────────────────────────────────────────────────────────────────────┘    │

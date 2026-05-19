@@ -66,13 +66,13 @@ Output directory (`public/`) deployed to Cloudflare edge network.
 
 ## Build Commands
 
-### www.wheelofheaven.io
+### www.wheelofheaven.io (deployed at www.wheelofheaven.world)
 
 ```
 curl -sL https://github.com/getzola/zola/releases/download/v0.22.0/zola-v0.22.0-x86_64-unknown-linux-gnu.tar.gz -o zola.tar.gz && tar xzf zola.tar.gz && ./zola build
 ```
 
-### api.wheelofheaven.io
+### api.wheelofheaven.io (deployed at api.wheelofheaven.world)
 
 ```
 curl -sL https://github.com/getzola/zola/releases/download/v0.22.0/zola-v0.22.0-x86_64-unknown-linux-gnu.tar.gz -o zola.tar.gz && tar xzf zola.tar.gz && python3 scripts/prebuild.py && ./zola build

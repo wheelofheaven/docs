@@ -58,7 +58,7 @@ Site available at http://127.0.0.1:1199
 
 ## Repository Setup
 
-### www.wheelofheaven.io
+### www.wheelofheaven.io (deployed at www.wheelofheaven.world)
 
 ```bash
 git clone --recursive git@github.com:wheelofheaven/www.wheelofheaven.io.git
@@ -66,7 +66,7 @@ cd www.wheelofheaven.io
 mise run serve
 ```
 
-### api.wheelofheaven.io
+### api.wheelofheaven.io (deployed at api.wheelofheaven.world)
 
 ```bash
 git clone --recursive git@github.com:wheelofheaven/api.wheelofheaven.io.git

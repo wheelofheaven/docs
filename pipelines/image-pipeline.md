@@ -81,7 +81,7 @@ python scripts/deploy_to_cdn.py --source processed/
 ### Process
 
 1. Scans processed directory
-2. Uploads to assets.wheelofheaven.io
+2. Uploads to assets.wheelofheaven.world
 3. Organizes by category (wiki/, timeline/, etc.)
 4. Sets cache headers
 
@@ -103,9 +103,9 @@ The shortcode:
 ```html
 <figure class="figure">
   <picture>
-    <source srcset="https://assets.wheelofheaven.io/images/wiki/elohim-creation.avif" type="image/avif">
-    <source srcset="https://assets.wheelofheaven.io/images/wiki/elohim-creation.webp" type="image/webp">
-    <img src="https://assets.wheelofheaven.io/images/wiki/elohim-creation.jpg"
+    <source srcset="https://assets.wheelofheaven.world/images/wiki/elohim-creation.avif" type="image/avif">
+    <source srcset="https://assets.wheelofheaven.world/images/wiki/elohim-creation.webp" type="image/webp">
+    <img src="https://assets.wheelofheaven.world/images/wiki/elohim-creation.jpg"
          alt="The Elohim creating life"
          loading="lazy"
          decoding="async">

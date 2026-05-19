@@ -1,31 +1,32 @@
-# www.wheelofheaven.io
+# www.wheelofheaven.world
 
 The main public-facing knowledge base website.
 
 ## Overview
 
-- **URL:** https://www.wheelofheaven.io
+- **URL:** https://www.wheelofheaven.world
 - **Generator:** Zola v0.22.0
 - **Hosting:** Cloudflare Pages
 - **Theme:** Bifrost
-- **Languages:** 9
+- **Languages:** 10 (en, de, fr, es, ru, ja, zh, zh-Hant, ko, he — Hebrew renders RTL)
 
 ## Content Sections
 
-| Section | Path | Template | Count |
+| Section | Path | Template | Notes |
 |---------|------|----------|-------|
-| Wiki | `/wiki/` | `wiki-page.html` | 102 |
-| Timeline | `/timeline/` | `timeline-section.html` | 15 |
-| Library | `/library/` | `library-book.html` | 6 books |
-| Resources | `/resources/` | `resources-page.html` | 68 |
-| Essentials | `/essentials/` | `essentials-page.html` | 7 |
-| Explainers | `/explainers/` | `explainer-page.html` | 2 |
+| Wiki | `/wiki/` | `wiki-page.html` | Encyclopedia of terms, figures, motifs |
+| Timeline | `/timeline/` | `timeline-page.html` | Twelve precessional ages |
+| Library | `/library/` | `library-book.html` | Sacred and primary texts with paragraph-level commentary |
+| Articles | `/articles/` | `articles-page.html` | Long-form essays and explainers (idea-driven, evergreen) |
+| News | `/news/` | `news-page.html` | Newsroom dispatches (event-driven, decays) |
+| Sources | `/sources/` | `sources-section.html` | Living bibliography, JSON-driven from `data/sources.json` |
+| Press | `/press/` | `info-page.html` | Press kit — brand assets, palette, contact |
 
 ## Configuration
 
 **config.toml:**
 ```toml
-base_url = "https://www.wheelofheaven.io"
+base_url = "https://www.wheelofheaven.world"
 default_language = "en"
 theme = "bifrost"
 compile_sass = true
@@ -36,7 +37,7 @@ generate_feeds = true
 index_format = "fuse_json"
 
 [extra]
-cdn_url = "https://assets.wheelofheaven.io"
+cdn_url = "https://assets.wheelofheaven.world"
 ```
 
 ## Build Commands

@@ -97,7 +97,7 @@ Format: `{CODE}-{chapter}:{paragraph}`
 
 Get catalog:
 ```
-GET https://api.wheelofheaven.io/v1/traditions/
+GET https://api.wheelofheaven.world/v1/traditions/
 ```
 
 ## Template Usage

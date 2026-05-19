@@ -1,10 +1,10 @@
-# api.wheelofheaven.io
+# api.wheelofheaven.world
 
 JSON API providing programmatic access to Wheel of Heaven content.
 
 ## Overview
 
-- **URL:** https://api.wheelofheaven.io
+- **URL:** https://api.wheelofheaven.world
 - **Generator:** Zola v0.22.0
 - **Hosting:** Cloudflare Pages
 - **Format:** JSON REST API
@@ -156,7 +156,7 @@ api.wheelofheaven.io/
 
 ```javascript
 // Fetch wiki entries
-const response = await fetch('https://api.wheelofheaven.io/v1/wiki/');
+const response = await fetch('https://api.wheelofheaven.world/v1/wiki/');
 const data = await response.json();
 
 console.log(`Found ${data.metadata.count} wiki entries`);

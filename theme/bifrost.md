@@ -7,11 +7,11 @@ A multilingual knowledge base theme for Zola, named after the rainbow bridge in 
 - **Repository:** github.com/wheelofheaven/bifrost
 - **License:** CC0-1.0 (Public Domain)
 - **Zola Version:** 0.19.0+
-- **Languages:** 9 supported
+- **Languages:** 10 supported
 
 ## Features
 
-- **Multilingual** - 9 languages with RTL support ready
+- **Multilingual** - 10 languages with RTL handling for Hebrew (`he`)
 - **Dark/Light Mode** - System-aware with manual toggle
 - **Responsive** - Mobile-first design
 - **Accessible** - WCAG 2.1 AA compliant
@@ -67,21 +67,22 @@ bifrost/
 | Template | Section |
 |----------|---------|
 | `wiki-section.html` | Wiki index |
-| `timeline-section.html` | Timeline/ages |
-| `library-section.html` | Book library |
-| `resources-section.html` | Resources |
-| `essentials-section.html` | Quick guides |
-| `explainer-section.html` | In-depth articles |
+| `timeline-section.html` | Timeline/ages index |
+| `library-section.html` | Book library index |
+| `articles-section.html` | Articles index |
+| `news-section.html` | Newsroom dispatches index |
+| `sources-section.html` | JSON-driven bibliography page |
 
 ### Page Templates
 
 | Template | Content Type |
 |----------|--------------|
 | `wiki-page.html` | Wiki entries |
+| `timeline-page.html` | Precessional ages |
 | `library-book.html` | Book reader |
-| `resources-page.html` | Resource pages |
-| `essentials-page.html` | Guide pages |
-| `explainer-page.html` | Article pages |
+| `articles-page.html` | Long-form essays |
+| `news-page.html` | Newsroom dispatches |
+| `info-page.html` | Standalone pages (about, press, contact, etc.) |
 
 ## Shortcodes
 
@@ -131,7 +132,7 @@ dark_mode = true
 search = true
 responsive = true
 palette = "bifrost"
-sections = ["wiki", "timeline", "library", "resources", "essentials", "explainers"]
+sections = ["wiki", "timeline", "library", "articles", "news", "sources"]
 ```
 
 ## Customization

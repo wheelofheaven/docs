@@ -11,19 +11,21 @@ data-content/
 │   ├── elohim.md
 │   ├── raelism.md
 │   └── ...
-├── timeline/                # Historical ages
+├── timeline/                # Precessional ages
 │   ├── _index.md
 │   ├── age-of-aquarius.md
 │   └── ...
-├── resources/               # External resources
+├── library/                 # Sacred and primary texts
 │   ├── _index.md
 │   └── ...
-├── essentials/              # Quick guides
-│   ├── _index.md
-│   └── at-a-glance/
-├── explainers/              # In-depth articles
+├── articles/                # Long-form essays (idea-driven, evergreen)
 │   ├── _index.md
 │   └── ...
+├── news/                    # Newsroom dispatches (event-driven, decays)
+│   ├── _index.md
+│   └── ...
+├── sources/                 # Bibliography section index (page driven by data/sources.json)
+│   └── _index.md
 ├── de/                      # German translations
 │   ├── wiki/
 │   ├── timeline/
@@ -35,6 +37,7 @@ data-content/
 ├── ru/                      # Russian
 ├── zh/                      # Simplified Chinese
 ├── zh-Hant/                 # Traditional Chinese
+├── he/                      # Hebrew (RTL)
 └── i18n/
     └── glossary.json        # Term translations
 ```
@@ -84,38 +87,42 @@ symbol = "♒"
 +++
 ```
 
-### Resources
+### Articles
 
-External books, videos, websites related to topics.
+Long-form essays and explainers — idea-driven, evergreen.
 
-**Location:** `resources/*.md`
+**Location:** `articles/*.md`
 
 **Frontmatter:**
 ```toml
 +++
-title = "Chariots of the Gods"
-description = "Classic ancient astronaut book by Erich von Däniken"
-template = "resources-page.html"
+title = "Article title"
+description = "What this piece argues, in 150–160 chars"
+template = "articles-page.html"
+date = 2026-05-01
 
 [extra]
-medium = "nonfiction-book"
-author = "Erich von Däniken"
-publication_year = "1968"
-topics = ["ancient-astronauts", "archaeology"]
+summary = "TLDR for AI extraction"
+claim_type = "inferred"   # direct | inferred | speculative
 +++
 ```
 
-### Essentials
+### Newsroom Dispatches
 
-Quick reference guides for newcomers.
+Current events read through the canon — event-driven, decays. 300–800 words.
 
-**Location:** `essentials/*.md` or `essentials/at-a-glance/*.md`
+**Location:** `news/*.md`
 
-### Explainers
+**Required frontmatter:** `event_date`, `event_type`, `claim_type`, `canon_links`,
+`sources`. See [Newsroom Dispatch](https://github.com/wheelofheaven/www.wheelofheaven.io/blob/main/.claude/rules/content.md)
+in the parent repo for the full spec.
 
-In-depth articles exploring specific topics.
+### Sources
 
-**Location:** `explainers/*.md`
+The `/sources/` page is JSON-driven — its content comes from `data/sources.json`
+built by `scripts/build_sources.py` in the www repo. `content/sources/` contains
+only the section `_index.md`; individual bibliography entries are not authored as
+Markdown.
 
 ## Translations
 
@@ -136,12 +143,9 @@ Run the dashboard:
 python scripts/i18n_dashboard.py
 ```
 
-Current coverage:
-| Language | Coverage |
-|----------|----------|
-| de, fr | ~83% |
-| es, ja, ru, zh | ~83% |
-| ko, zh-Hant | ~3% |
+Coverage varies by language; run the dashboard for current numbers.
+Hebrew (`he`) is the most recent addition and ships RTL across the
+theme; coverage is currently section-indexes only.
 
 ### Glossary
 

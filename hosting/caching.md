@@ -14,7 +14,7 @@ Overview of CDN and browser caching configuration.
 
 ## Cache Configuration by Site
 
-### www.wheelofheaven.io
+### www.wheelofheaven.world
 
 | Asset Type | Browser TTL | Edge TTL | Strategy |
 |------------|-------------|----------|----------|
@@ -23,7 +23,7 @@ Overview of CDN and browser caching configuration.
 | Fonts | 1 year | 1 year | Immutable |
 | Images | 1 month | 1 year | Long-lived |
 
-### api.wheelofheaven.io
+### api.wheelofheaven.world
 
 | Endpoint | Browser TTL | Edge TTL | Header |
 |----------|-------------|----------|--------|
@@ -35,7 +35,7 @@ Overview of CDN and browser caching configuration.
   Cache-Control: public, max-age=3600
 ```
 
-### assets.wheelofheaven.io
+### assets.wheelofheaven.world
 
 | Asset Type | Browser TTL | Edge TTL | Header |
 |------------|-------------|----------|--------|
@@ -48,7 +48,7 @@ Images are immutable - updates get new filenames.
 ### Page Rules (if needed)
 
 ```
-URL: assets.wheelofheaven.io/*
+URL: assets.wheelofheaven.world/*
 Setting: Cache Level = Cache Everything
 Edge TTL: 1 month
 Browser TTL: 1 year
@@ -100,7 +100,7 @@ The service worker manages its own cache:
 ### Check Cache Status
 
 ```bash
-curl -I https://www.wheelofheaven.io/ | grep -i cf-cache
+curl -I https://www.wheelofheaven.world/ | grep -i cf-cache
 ```
 
 Response headers:
@@ -112,7 +112,7 @@ Response headers:
 
 Add query string to bypass cache:
 ```
-https://www.wheelofheaven.io/?nocache=1
+https://www.wheelofheaven.world/?nocache=1
 ```
 
 Or use browser dev tools: Disable cache checkbox.
@@ -121,7 +121,7 @@ Or use browser dev tools: Disable cache checkbox.
 
 ### 1. Use CDN for Images
 
-All images served from `assets.wheelofheaven.io` with aggressive caching.
+All images served from `assets.wheelofheaven.world` with aggressive caching.
 
 ### 2. Minimize HTML Size
 

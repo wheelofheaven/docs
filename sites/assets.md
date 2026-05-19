@@ -1,10 +1,10 @@
-# assets.wheelofheaven.io
+# assets.wheelofheaven.world
 
 CDN for serving optimized images and static assets.
 
 ## Overview
 
-- **URL:** https://assets.wheelofheaven.io
+- **URL:** https://assets.wheelofheaven.world
 - **Hosting:** Cloudflare Pages
 - **Purpose:** Image CDN with format optimization
 
@@ -21,7 +21,7 @@ All images are served in multiple formats for optimal performance:
 ## URL Structure
 
 ```
-https://assets.wheelofheaven.io/images/{category}/{image-name}.{ext}
+https://assets.wheelofheaven.world/images/{category}/{image-name}.{ext}
 ```
 
 **Categories:**
@@ -41,9 +41,9 @@ The Bifrost theme's `figure` shortcode handles format selection:
 Generates:
 ```html
 <picture>
-  <source srcset="https://assets.wheelofheaven.io/images/wiki/elohim-creation.avif" type="image/avif">
-  <source srcset="https://assets.wheelofheaven.io/images/wiki/elohim-creation.webp" type="image/webp">
-  <img src="https://assets.wheelofheaven.io/images/wiki/elohim-creation.jpg" loading="lazy">
+  <source srcset="https://assets.wheelofheaven.world/images/wiki/elohim-creation.avif" type="image/avif">
+  <source srcset="https://assets.wheelofheaven.world/images/wiki/elohim-creation.webp" type="image/webp">
+  <img src="https://assets.wheelofheaven.world/images/wiki/elohim-creation.jpg" loading="lazy">
 </picture>
 ```
 
@@ -52,7 +52,7 @@ Generates:
 **www config.toml:**
 ```toml
 [extra]
-cdn_url = "https://assets.wheelofheaven.io"
+cdn_url = "https://assets.wheelofheaven.world"
 ```
 
 ## Image Processing Pipeline
