@@ -1,68 +1,33 @@
-# Wheel of Heaven Documentation
+# Wheel of Heaven Documentation — moved
 
-Technical documentation for the Wheel of Heaven knowledge base ecosystem.
+This repository's content has moved to a dedicated documentation site:
 
-## Quick Links
+**<https://docs.wheelofheaven.world>**
 
-| Topic | Description |
-|-------|-------------|
-| [Architecture Overview](architecture/overview.md) | System design and data flow |
-| [Local Development](development/setup.md) | Getting started guide |
-| [Content Guide](content/structure.md) | Writing and organizing content |
-| [Deployment](hosting/cloudflare-pages.md) | Hosting and CI/CD |
+Source repository:
+[`wheelofheaven/docs.wheelofheaven.world`](https://github.com/wheelofheaven/docs.wheelofheaven.world).
 
-## Sites
+This repo is **archived** and kept as a historical snapshot of the
+pre-2026-05 documentation. Updates and new docs happen in the new repo.
 
-| Site | URL | Purpose |
-|------|-----|---------|
-| www | [wheelofheaven.world](https://www.wheelofheaven.world) | Main knowledge base |
-| api | [api.wheelofheaven.world](https://api.wheelofheaven.world) | JSON API |
-| assets | [assets.wheelofheaven.world](https://assets.wheelofheaven.world) | CDN for images |
+## Where the old content lives now
 
-## Repository Map
+| Was here | Now at |
+|---|---|
+| `architecture/overview.md` | [Architecture Overview](https://docs.wheelofheaven.world/architecture/overview/) |
+| `architecture/repositories.md` | [Repository Inventory](https://docs.wheelofheaven.world/reference/repository-inventory/) |
+| `sites/{www,api,assets}.md` | [Architecture → Sites](https://docs.wheelofheaven.world/architecture/sites/) |
+| `theme/bifrost.md` | [Bifrost Theme](https://docs.wheelofheaven.world/contributing/dev/bifrost-theme/) |
+| `content/structure.md` | [Content Overview](https://docs.wheelofheaven.world/contributing/content/overview/) |
+| `library/book-format.md` | [Library Book Format](https://docs.wheelofheaven.world/reference/library-book-format/) |
+| `library/catalog.md` | [Library Book](https://docs.wheelofheaven.world/contributing/content/library-book/) |
+| `pipelines/*` | [Pipelines](https://docs.wheelofheaven.world/contributing/dev/pipelines/) |
+| `hosting/cloudflare-pages.md` | [CI & Deploy](https://docs.wheelofheaven.world/contributing/dev/ci-deploy/) |
+| `hosting/caching.md` | [Hosting and Caching](https://docs.wheelofheaven.world/architecture/hosting-and-caching/) |
+| `development/setup.md` | [Local Setup](https://docs.wheelofheaven.world/contributing/dev/local-setup/) |
+| `domain-migration-world.md` | [Changelog](https://docs.wheelofheaven.world/reference/changelog/) |
 
-```
-wheelofheaven/
-├── www.wheelofheaven.io    # Main Zola site
-├── api.wheelofheaven.io    # JSON API (Zola)
-├── bifrost                 # Zola theme
-├── data-content            # Markdown content (submodule)
-├── data-library            # Book JSON data (submodule)
-├── data-images             # Image processing pipeline
-├── docs                    # This documentation
-└── .claude                 # AI assistant context
-```
-
-## Technology Stack
-
-- **Static Site Generator:** [Zola](https://www.getzola.org/) v0.22.0
-- **Hosting:** Cloudflare Pages
-- **CDN:** Cloudflare (assets subdomain)
-- **Task Runner:** [mise](https://mise.jdx.dev/)
-- **Languages:** 10 (en, de, es, fr, ja, ko, ru, zh, zh-Hant, he)
-
-## Documentation Structure
-
-```
-docs/
-├── architecture/       # System design
-├── sites/              # Site-specific docs
-├── theme/              # Bifrost theme
-├── content/            # Content authoring
-├── library/            # Book/library system
-├── pipelines/          # Build & deploy
-├── hosting/            # Infrastructure
-├── development/        # Local setup
-└── reference/          # Glossary & tools
-```
-
-## Contributing
-
-1. Clone the docs repo
-2. Create/edit markdown files
-3. Follow existing conventions
-4. Submit PR for review
-
-## License
-
-CC0-1.0 (Public Domain)
+The Phase 2–4 buildout that produced the new site also added Quickstart,
+Project Map, per-content-type how-to guides, an editorial-passes /
+claim_type primer, and a full frontmatter field reference — content that
+never lived in this repo.
